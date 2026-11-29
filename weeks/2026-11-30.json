@@ -1,0 +1,123 @@
+{
+  "week_of": "2026-11-30",
+  "posts": [
+    {
+      "date": "2026-11-30",
+      "format": "carousel",
+      "series": "Sewing basics",
+      "topic": "Staystitching curved edges: what it is, where to use it, how to sew it",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "Staystitching: the easy step that saves necklines",
+          "subtitle": "One quick line of stitching stops curved edges from stretching out of shape before you even sew them.",
+          "icon": "dots"
+        },
+        {
+          "type": "point",
+          "number": 1,
+          "title": "What staystitching is",
+          "icon": "dots",
+          "body": "A single line of regular straight stitches sewn through one layer of fabric. It holds the threads in place so a cut edge can't stretch."
+        },
+        {
+          "type": "point",
+          "number": 2,
+          "title": "Where you need it",
+          "icon": "notch",
+          "body": "Curved and bias edges stretch the most: necklines, armholes and waistlines. Staystitch them as soon as you've cut the pieces, before handling them too much."
+        },
+        {
+          "type": "point",
+          "number": 3,
+          "title": "How to sew it",
+          "icon": "tape",
+          "body": "Stitch just inside the seam allowance, about 1 cm from the edge. Sew from each shoulder towards the centre so both sides behave the same."
+        },
+        {
+          "type": "cta",
+          "title": "Save this for sewing day",
+          "body": "Our step-by-step instructions tell you exactly when to staystitch, so your necklines stay smooth.",
+          "button": "patternperfection.store"
+        }
+      ],
+      "caption_ig": "Wavy neckline that won't lie flat? Staystitching is the fix you do before the problem starts 🪡\n\nIt's just one line of straight stitching on a single layer of fabric, but it keeps curved edges like necklines and armholes from stretching while you work.\n\nSwipe for what it is, where you need it and how to sew it.\n\nSave this post for your next project ✂️\n\n#sewingforbeginners #sewingtips #learntosew #sewingpatterns #isew",
+      "caption_fb": "Ever ended up with a stretched, wavy neckline? 🪡\n\nThat's what staystitching prevents:\n1️⃣ One line of straight stitches on a single layer\n2️⃣ Sew it on necklines, armholes and waistlines right after cutting\n3️⃣ Stitch inside the seam allowance, about 1 cm from the edge\n\nOur patterns tell you exactly when to do it, step by step: https://www.patternperfection.store/collections/all"
+    },
+    {
+      "date": "2026-12-02",
+      "format": "single",
+      "series": "Fabric tip",
+      "topic": "Cutting slippery fabrics on a layer of tissue paper",
+      "slides": [
+        {
+          "type": "single_tip",
+          "title": "Cut slippery fabric on tissue paper",
+          "icon": "scissors",
+          "body": "Satin, chiffon and silky viscose love to slide around. Lay tissue paper under the fabric, pin through all layers and cut through paper and fabric together. Everything stays put."
+        }
+      ],
+      "caption_ig": "Satin sliding off the table again? Here's the trick 🧵\n\nLay a sheet of tissue paper under your slippery fabric, pin the pattern through every layer and cut through the paper and fabric together.\n\nThe paper grips the fabric, so your pieces come out the right shape and on grain ✂️\n\nWhat's the trickiest fabric you've ever cut? Tell us below 👇\n\n#sewingtips #fabric #sewinghacks #sewingforbeginners #isew",
+      "caption_fb": "Cutting satin or chiffon this party season? 🧵\n\nTry this: put tissue paper under the fabric, pin through all the layers and cut through paper and fabric together. The paper stops the fabric sliding, so your pieces stay accurate.\n\nWhat's the most slippery fabric you've ever tamed? 😄"
+    },
+    {
+      "date": "2026-12-04",
+      "format": "carousel",
+      "series": "Fit & sizing",
+      "topic": "Adjusting for narrow or broad shoulders",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "Narrow or broad shoulders? Adjust the pattern",
+          "subtitle": "Your size fits everywhere except the shoulders? A small change to the pattern makes a big difference.",
+          "icon": "hanger"
+        },
+        {
+          "type": "point",
+          "number": 1,
+          "title": "Measure your shoulders",
+          "icon": "tape",
+          "body": "Measure from the bony point of one shoulder to the base of your neck. Ask a friend to help so the tape stays straight."
+        },
+        {
+          "type": "point",
+          "number": 2,
+          "title": "Compare with the pattern",
+          "icon": "size",
+          "body": "Choose your size from the XS–XL size chart, then measure the pattern's shoulder seam, leaving out the seam allowance. The difference is your adjustment."
+        },
+        {
+          "type": "point",
+          "number": 3,
+          "title": "Move the shoulder point",
+          "icon": "grade",
+          "body": "Mark the new shoulder point in or out by that amount, then redraw the armhole curve in one smooth line. Repeat on the back piece."
+        },
+        {
+          "type": "cta",
+          "title": "Find your perfect fit",
+          "body": "Every pattern includes sizes XS–XL with US and UK sizing and a clear size chart.",
+          "button": "Shop the patterns"
+        }
+      ],
+      "caption_ig": "Fits everywhere except the shoulders? You're not alone 📏\n\nShoulder width varies a lot from person to person, and a few millimetres can make a top or coat feel just right or slip off the shoulder.\n\nSwipe for 3 steps: measure, compare with the pattern, move the shoulder point.\n\nOur patterns come in XS–XL with US & UK sizing. Save this for your next fitting 🪡\n\n#sewingpatterns #fittingtips #sewingforbeginners #sewingtips #memade",
+      "caption_fb": "Shoulders too wide or too narrow on your makes? 📏\n\n1️⃣ Measure from your shoulder point to the base of your neck\n2️⃣ Compare with the pattern's shoulder seam (without seam allowance)\n3️⃣ Move the shoulder point and redraw the armhole smoothly\n\nAll our patterns come in XS–XL with US and UK sizing: https://www.patternperfection.store/collections/all"
+    },
+    {
+      "date": "2026-12-06",
+      "format": "single",
+      "series": "Community",
+      "topic": "What you're sewing to wear this December party season",
+      "slides": [
+        {
+          "type": "question",
+          "title": "Party season is here: what are you sewing to wear in December?",
+          "body": "A festive dress, a cosy layer or something completely new? We'd love to hear your plans.",
+          "prompt": "Tell us in the comments"
+        }
+      ],
+      "caption_ig": "December is here and the party season is calling ✨\n\nSo tell us: what's on your sewing machine right now?\n\n👗 Something festive to dress up in\n🧥 A cosy layer for the cold evenings\n🎁 Or are you still deciding?\n\nShare your plans in the comments 👇 Need inspiration? Our patterns are in the shop (link in bio), in sizes XS–XL.\n\n#sewingcommunity #sewingpatterns #memade #isew #handmadewardrobe",
+      "caption_fb": "Party season is here ✨\n\nWhat are you sewing to wear this December: something festive, something cosy, or still deciding? Tell us in the comments!\n\nAll our patterns come in XS–XL with US and UK sizing:\nhttps://www.patternperfection.store/collections/all"
+    }
+  ]
+}
