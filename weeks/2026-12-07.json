@@ -1,0 +1,121 @@
+{
+  "week_of": "2026-12-07",
+  "posts": [
+    {
+      "date": "2026-12-07",
+      "format": "carousel",
+      "series": "Sewing basics",
+      "topic": "Understitching facings and linings: what it is, where to use it, how to sew it",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "Understitching: the secret to crisp edges",
+          "subtitle": "Stop facings and linings from rolling to the outside with one simple line of stitching.",
+          "icon": "scissors"
+        },
+        {
+          "type": "point",
+          "number": 1,
+          "title": "What understitching is",
+          "body": "A line of stitching that joins the seam allowance to the facing or lining only. It's hidden on the inside, but it stops the facing peeking out."
+        },
+        {
+          "type": "point",
+          "number": 2,
+          "title": "Where you need it",
+          "icon": "notch",
+          "body": "Anywhere a facing or lining meets the garment edge: necklines, armholes, waistbands and the front edges of jackets. Clip any curves first."
+        },
+        {
+          "type": "point",
+          "number": 3,
+          "title": "How to sew it",
+          "body": "Press the seam allowance towards the facing. From the right side, stitch on the facing about 3 mm from the seam, catching the allowance underneath. Then fold and press."
+        },
+        {
+          "type": "cta",
+          "title": "Save this for sewing day",
+          "body": "Our step-by-step instructions show you exactly when to understitch, so every edge lies flat.",
+          "button": "patternperfection.store"
+        }
+      ],
+      "caption_ig": "Facing that keeps rolling out of your neckline? Understitching is the fix 🪡\n\nIt's one line of stitching that holds the seam allowance to the facing or lining, so the edge folds neatly to the inside and stays there.\n\nSwipe for what it is, where you need it and how to sew it.\n\nSave this post for your next project ✂️\n\n#sewingforbeginners #sewingtips #learntosew #sewingpatterns #isew",
+      "caption_fb": "Does your facing keep peeking out at the neckline? 🪡\n\nUnderstitching keeps it in place:\n1️⃣ Press the seam allowance towards the facing\n2️⃣ Stitch on the facing, about 3 mm from the seam, catching the allowance\n3️⃣ Fold the facing inside and press\n\nOur patterns tell you exactly when to do it, step by step: https://www.patternperfection.store/collections/all"
+    },
+    {
+      "date": "2026-12-09",
+      "format": "single",
+      "series": "Fabric tip",
+      "topic": "Straighten the cut edge by pulling a thread before cutting",
+      "slides": [
+        {
+          "type": "single_tip",
+          "title": "Pull a thread to find a straight edge",
+          "icon": "grainline",
+          "body": "Shop-cut ends are rarely straight. Snip into the selvedge, gently pull one crosswise thread and cut along the line it leaves. Now your fabric is truly on grain."
+        }
+      ],
+      "caption_ig": "Fabric cut a little wonky at the shop? It happens all the time 🧵\n\nSnip into the selvedge, gently pull out one crosswise thread and cut along the line it leaves behind.\n\nThat gives you a perfectly straight edge, so you can line up the grainline properly and your garment hangs straight ✂️\n\nHave you tried this trick before? Tell us below 👇\n\n#sewingtips #fabric #sewinghacks #sewingforbeginners #isew",
+      "caption_fb": "Quick fabric tip for your next project 🧵\n\nIf the shop cut your fabric at an angle, snip into the selvedge, pull one crosswise thread and cut along the line it leaves. You get a truly straight edge, which makes lining up the grain so much easier.\n\nWorks best on woven fabrics like cotton and linen. Have you tried it? 😊"
+    },
+    {
+      "date": "2026-12-11",
+      "format": "carousel",
+      "series": "Fit & sizing",
+      "topic": "Checking and moving the bust dart point",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "Is your bust dart in the right place?",
+          "subtitle": "A dart that points too high or too low pulls the whole bodice. Here's how to check it.",
+          "icon": "dart"
+        },
+        {
+          "type": "point",
+          "number": 1,
+          "title": "Measure to your bust point",
+          "icon": "tape",
+          "body": "Measure from the base of your neck at the shoulder down to the fullest point of your bust. Note how far apart your two bust points are too."
+        },
+        {
+          "type": "point",
+          "number": 2,
+          "title": "Compare with the pattern",
+          "icon": "size",
+          "body": "Choose your size from the XS–XL size chart, then mark the same measurement on the pattern. The dart should end about 2 cm before that mark."
+        },
+        {
+          "type": "point",
+          "number": 3,
+          "title": "Move the dart point",
+          "icon": "dart",
+          "body": "Mark the new point, then redraw both dart legs from the side seam to it. Keep the dart the same width at the seam so everything still matches."
+        },
+        {
+          "type": "cta",
+          "title": "Find your perfect fit",
+          "body": "Every pattern includes sizes XS–XL with US and UK sizing and a clear size chart.",
+          "button": "Shop the patterns"
+        }
+      ],
+      "caption_ig": "Bodice pulling or wrinkling around the bust? The dart might be in the wrong place 📏\n\nEvery body is different, so the bust point on a pattern won't always match yours. Moving it takes just a few minutes on paper.\n\nSwipe for 3 steps: measure, compare with the pattern, move the dart point.\n\nOur patterns come in XS–XL with US & UK sizing. Save this for your next fitting 🪡\n\n#sewingpatterns #fittingtips #sewingforbeginners #sewingtips #memade",
+      "caption_fb": "Is your bust dart pointing in the right place? 📏\n\n1️⃣ Measure from your shoulder to your bust point\n2️⃣ Mark the same measurement on the pattern\n3️⃣ Redraw the dart to end about 2 cm before that point\n\nAll our patterns come in XS–XL with US and UK sizing: https://www.patternperfection.store/collections/all"
+    },
+    {
+      "date": "2026-12-13",
+      "format": "single",
+      "series": "Community",
+      "topic": "The one sewing tool you couldn't live without",
+      "slides": [
+        {
+          "type": "question",
+          "title": "Tell us: which sewing tool could you never live without?",
+          "body": "Sharp scissors, a trusty tape measure or something nobody else has heard of?",
+          "prompt": "Share yours below"
+        }
+      ],
+      "caption_ig": "Every sewist has that one tool they'd rescue first ✂️\n\nSo tell us: which one could you never live without?\n\n✂️ Sharp fabric scissors\n📏 A trusty tape measure\n🪡 Something unusual we've never heard of?\n\nShare yours in the comments 👇 Looking for your next project? Our patterns are in the shop (link in bio), in sizes XS–XL.\n\n#sewingcommunity #sewingpatterns #memade #isew #handmadewardrobe",
+      "caption_fb": "Quick question for our sewing community ✂️\n\nWhich sewing tool could you never live without? Your favourite scissors, a tape measure, or something a little unusual? Tell us in the comments!\n\nAll our patterns come in XS–XL with US and UK sizing:\nhttps://www.patternperfection.store/collections/all"
+    }
+  ]
+}
